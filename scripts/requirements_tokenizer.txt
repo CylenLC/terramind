@@ -10,7 +10,7 @@
 
 # 核心依赖
 diffusers==0.30.0         # DiVAE diffusion decoder (必须版本，API 兼容性)
-einops>=0.7.0             # tensor rearrange (tokenizer 内部使用)
+einops>=0.8.2             # tensor rearrange (tokenizer 内部使用)
 numcodecs>=0.12.0         # zarr blosc 解码 (TerraMesh 数据格式)
 
 # 可视化与评估
