@@ -14,7 +14,7 @@ einops>=0.7.0             # tensor rearrange (tokenizer 内部使用)
 numcodecs>=0.12.0         # zarr blosc 解码 (TerraMesh 数据格式)
 
 # 可视化与评估
-matplotlib>=3.7.0
+matplotlib>=3.10.9
 scikit-image>=0.21.0      # 可选: SSIM 指标
 
 # 进度条
