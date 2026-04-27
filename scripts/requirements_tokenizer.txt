@@ -1,0 +1,26 @@
+# DEM Tokenizer 训练和评估依赖
+# 安装命令: uv pip install -r scripts/requirements_tokenizer.txt
+
+# PyTorch (CUDA 12.x, 适用于 1080Ti)
+# 注意: 1080Ti 支持 CUDA 11.x 和 12.x，请根据系统 CUDA 版本选择
+# CUDA 12.1:
+# torch>=2.1.0 --index-url https://download.pytorch.org/whl/cu121
+# CUDA 11.8:
+# torch>=2.1.0 --index-url https://download.pytorch.org/whl/cu118
+
+# 核心依赖
+diffusers==0.30.0         # DiVAE diffusion decoder (必须版本，API 兼容性)
+einops>=0.7.0             # tensor rearrange (tokenizer 内部使用)
+numcodecs>=0.12.0         # zarr blosc 解码 (TerraMesh 数据格式)
+
+# 可视化与评估
+matplotlib>=3.7.0
+scikit-image>=0.21.0      # 可选: SSIM 指标
+
+# 进度条
+tqdm>=4.65.0
+
+# 已经是 terratorch 依赖，通常已安装:
+# numpy>=2.0
+# torch>2.0
+# torchvision
